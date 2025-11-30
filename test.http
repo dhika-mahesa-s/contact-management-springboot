@@ -1,0 +1,38 @@
+###Register
+POST http://localhost:8080/api/users
+Accept: application/json
+Content-Type: application/json
+
+{
+  "username" : "poji",
+  "password": "rahasia",
+  "name": "poji"
+}
+
+###Login
+# @no-redirect
+POST http://localhost:8080/api/auth/login
+Accept: application/json
+Content-Type: application/json
+
+{
+  "username": "pojiganteng",
+  "password": "rahasia"
+}
+
+###Get User
+GET http://localhost:8080/api/users/current
+Accept: application/json
+Content-Type: application/json
+X-API-TOKEN: d1c8a245-f8e0-4608-a65d-f2701e4c20cb
+
+###Update User
+PATCH http://localhost:8080/api/users/current
+Accept: application/json
+Content-Type: application/json
+X-API-TOKEN: d1c8a245-f8e0-4608-a65d-f2701e4c20cb
+
+
+{
+  "password": "pojiahmad"
+}
